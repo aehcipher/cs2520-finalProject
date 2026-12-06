@@ -6,7 +6,7 @@
 
 2. Download the Medical Costs dataset, either directly from the [website](https://www.kaggle.com/datasets/waqi786/medical-costs), or by using the following curl command:
 
-    `curl -L -o ~/Downloads/medical-costs.zip https://www.kaggle.com/api/v1/datasets/download/waqi786/medical-costs`
+    `curl -L -o ./medical-costs.zip https://www.kaggle.com/api/v1/datasets/download/waqi786/medical-costs`
 
 3. Extract the dataset, and save the .csv file as `medical_costs.csv`
 
