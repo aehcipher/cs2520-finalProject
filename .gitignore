@@ -1,0 +1,8 @@
+.DS_Store
+medical_costs.csv
+pyproject.toml
+.python-version
+src/cs2520_finalproject/__init__.py
+/src
+/.venv
+uv.lock
