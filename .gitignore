@@ -6,3 +6,4 @@ src/cs2520_finalproject/__init__.py
 /src
 /.venv
 uv.lock
+medical_costs_fixed.csv
