@@ -56,7 +56,7 @@ def _predict(processed_data: torch.Tensor) -> float:
 #STARTUP
 # Load the pre-trained model
 model = MLP()
-model.load_state_dict(torch.load("model.pth"))
+model.load_state_dict(torch.load("model.pth", map_location=torch.device("cpu"), weights_only=True))
 model.eval()
 
 app = fastapi.FastAPI()
@@ -100,6 +100,11 @@ def predict(input_data: InputData):
 @app.get("/")
 def serve_html():
   return FileResponse("index.html")
+
+# Serve CSS file
+@app.get("/style.css")
+def style():
+    return FileResponse("style.css")
 
 # Serve JS file
 @app.get("/script.js")

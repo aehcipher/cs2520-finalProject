@@ -12,7 +12,7 @@
 
 4. Create a new python virtual environment using **Python 12**
 
-5. Inside the virutal environment, do the following:  
+5. Inside the virtual environment, do the following:  
 
     a. Install the python package `ipykernel`
 
@@ -29,7 +29,7 @@
 2. Simply run python(or python3) main.py or click the run button on the main.py file in your IDE.
 3. Then visit url it prints in the terminal, it most likely be: http://0.0.0.0:8000
 
-NOTE: When you visit the website the server will print 404 for GET "favicon.ico" request, this is becaue we don't have an icon image
+NOTE: When you visit the website the server will print 404 for GET "favicon.ico" request, this is because we don't have an icon image
 ## Team Members
 | Name | Github Username |
 | --- | --- |

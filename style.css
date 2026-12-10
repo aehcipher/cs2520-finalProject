@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: #000000;
+}
+
+body {
+    font-family: Arial, sans-serif !important;
+    background: #000000 !important;
+    color: #39ff14 !important;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+/* ALL HEADINGS */
+
+h1, h2 {
+    color: #39ff14 !important;
+    text-shadow: 0 0 10px #39ff14;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+/* FORM */
+
+form {
+    background: #080808 !important;
+    padding: 30px;
+    border: 2px solid #39ff14;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #39ff14;
+}
+
+/* LABELS */
+
+label {
+    display: inline-block;
+    color: #39ff14 !important;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* INPUTS */
+
+input, select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    background: #000000 !important;
+    color: #39ff14 !important;
+    border: 2px solid #39ff14 !important;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 15px #39ff14;
+}
+
+option {
+    background: #000000;
+    color: #39ff14;
+}
+
+/* BUTTON */
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #39ff14 !important;
+    color: #000000 !important;
+    border: 2px solid #39ff14;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 0 0 20px #39ff14;
+}
+
+button:hover {
+    background: #000000 !important;
+    color: #39ff14 !important;
+    box-shadow: 0 0 30px #39ff14;
+}
+
+/* PREDICTION */
+
+#prediction {
+    background: #080808 !important;
+    color: #39ff14 !important;
+    border: 2px solid #39ff14;
+    border-radius: 10px;
+    padding: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    text-shadow: 0 0 12px #39ff14;
+    box-shadow: 0 0 15px #39ff14;
+}
+
+/* COMPARISONS */
+
+#comparisons {
+    list-style: none;
+    padding: 0;
+}
+
+#comparisons li {
+    background: #080808 !important;
+    color: #39ff14 !important;
+    border: 2px solid #39ff14;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 0 10px #39ff14;
+}
+
+/* DISCLAIMER */
+
+body > p {
+    color: #39ff14 !important;
+    text-align: center;
+    margin-top: 30px;
+}
